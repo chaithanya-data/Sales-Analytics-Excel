@@ -53,9 +53,3 @@ This project analyzes **1M+ sales records (2019–2021)** for AtliQ Hardwares us
 ### Market Performance vs Target
 <img width="974" height="1192" alt="market_vs_target" src="https://github.com/user-attachments/assets/efc180a3-2280-4e36-8165-8053fcbfb2ef" />
 
-
-
-## Author
-**Chaithanya Nalla** 
-[LinkedIn](linkedin.com/in/chaithanya-nalla-8181ab32b)
-chaithanyanalla29@gmail.com

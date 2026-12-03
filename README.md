@@ -57,5 +57,5 @@ This project analyzes **1M+ sales records (2019–2021)** for AtliQ Hardwares us
 
 ## Author
 **Chaithanya Nalla** 
-!(linkedin.com/in/chaithanya-nalla-8181ab32b)
- chaithanyanalla29@gmail.com
+[LinkedIn](linkedin.com/in/chaithanya-nalla-8181ab32b)
+chaithanyanalla29@gmail.com

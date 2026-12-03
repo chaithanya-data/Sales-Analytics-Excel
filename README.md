@@ -6,8 +6,8 @@ This project analyzes **1M+ sales records (2019–2021)** for AtliQ Hardwares us
 
 **Objectives**
 
-**1.** Create a [Customer Performance Report](https://github.com/chaithanya-data/Sales-Analytics-Excel/blob/main/Customer%20Performance%20Report.pdf)_which tracks Net sales (NS) by customer for 2019–2021, with year-over-year growth.   
-**2.** Conduct a comprehensive comparison between [Market Performance and Sales Targets](https://github.com/chaithanya-data/Sales-Analytics-Excel/blob/main/Market%20Performance%20Vs%20Target.pdf) for every country and measure the gap.
+**1.** Create a [Customer Performance Report](https://github.com/chaithanya-data/Sales-Analytics-Excel/blob/main/Customer%20Performance%20Report.pdf)which tracks Net sales (NS) by customer for 2019–2021, with year-over-year growth.   
+**2.** Conduct a comprehensive comparison between [Market Performance and Sales Target](https://github.com/chaithanya-data/Sales-Analytics-Excel/blob/main/Market%20Performance%20Vs%20Target.pdf) for every country and measure the gap.
 
 ## Tools & Excel Features
 | Feature | How it was used |

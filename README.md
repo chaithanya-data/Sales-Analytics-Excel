@@ -47,15 +47,15 @@ This project analyzes **1M+ sales records (2019–2021)** for AtliQ Hardwares us
 
 ## Dashboard Preview
 ### Customer Performance Report
-![Customer Performance Report]<img width="1062" height="1614" alt="customer_performance" src="https://github.com/user-attachments/assets/bea17013-883a-40f9-a8a6-0f50742cffe4" />
+<img width="1062" height="1614" alt="customer_performance" src="https://github.com/user-attachments/assets/bea17013-883a-40f9-a8a6-0f50742cffe4" />
 
 
 ### Market Performance vs Target
-![Market Performance vs Target]<img width="974" height="1192" alt="market_vs_target" src="https://github.com/user-attachments/assets/efc180a3-2280-4e36-8165-8053fcbfb2ef" />
+<img width="974" height="1192" alt="market_vs_target" src="https://github.com/user-attachments/assets/efc180a3-2280-4e36-8165-8053fcbfb2ef" />
 
 
 
 ## Author
 **Chaithanya Nalla** 
- linkedin.com/in/chaithanya-nalla-8181ab32b
+ < inkedin.com/in/chaithanya-nalla-8181ab32b>
  chaithanyanalla29@gmail.com
